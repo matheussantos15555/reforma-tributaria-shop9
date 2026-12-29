@@ -1,0 +1,19 @@
+{
+  "name": "Guia Reforma Tributária 2027 · Shop Control 9",
+  "short_name": "Reforma Shop 9",
+  "description": "Aplicativo interativo protegido com vídeo narrado, checklist e simulador CBS/IBS.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09142b",
+  "theme_color": "#132c63",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

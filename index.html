@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#132c63" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Acesso Restrito · Reforma Tributária Shop Control 9</title>
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="icon" type="image/svg+xml" href="./icon.svg" />
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+    background:
+      radial-gradient(70% 60% at 85% 10%, rgba(56, 189, 248, 0.25), transparent 60%),
+      radial-gradient(60% 60% at 15% 95%, rgba(16, 185, 129, 0.2), transparent 60%),
+      linear-gradient(145deg, #070d1c 0%, #0f214a 55%, #173673 100%);
+    color: #f8fafc;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+  }
+  .card {
+    width: 100%;
+    max-width: 430px;
+    background: rgba(11, 20, 40, 0.86);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    border-radius: 22px;
+    padding: 34px 30px;
+    box-shadow: 0 30px 70px -15px rgba(0, 0, 0, 0.65);
+  }
+  .logo-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 22px;
+  }
+  .mark {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #38bdf8, #2563eb 60%, #4f46e5);
+    display: grid;
+    place-items: center;
+    font-weight: 900;
+    font-size: 1.25rem;
+    letter-spacing: -0.04em;
+    color: #fff;
+    box-shadow: 0 10px 25px -5px rgba(56, 189, 248, 0.55);
+  }
+  h1 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.25; }
+  .sub { font-size: 0.83rem; color: #93c5fd; margin-top: 3px; }
+  .badge-sec {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(16, 185, 129, 0.16);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    color: #6ee7b7;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    margin-bottom: 22px;
+  }
+  .field { margin-bottom: 16px; }
+  label {
+    display: block;
+    font-size: 0.76rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #cbd5e1;
+    margin-bottom: 7px;
+  }
+  input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    background: rgba(15, 23, 42, 0.75);
+    color: #fff;
+    font-size: 0.95rem;
+    font-family: inherit;
+    outline: none;
+    transition: all 0.18s ease;
+  }
+  input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25);
+  }
+  button.submit-btn {
+    width: 100%;
+    padding: 13px 16px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 700;
+    font-family: inherit;
+    cursor: pointer;
+    box-shadow: 0 10px 24px -6px rgba(37, 99, 235, 0.65);
+    transition: all 0.18s ease;
+    margin-top: 4px;
+  }
+  button.submit-btn:hover { filter: brightness(1.1); transform: translateY(-1px); }
+  button.submit-btn:disabled { opacity: 0.6; cursor: wait; transform: none; }
+  .err {
+    margin-top: 14px;
+    padding: 11px 14px;
+    border-radius: 10px;
+    background: rgba(244, 63, 94, 0.18);
+    border: 1px solid rgba(251, 113, 133, 0.45);
+    color: #fecdd3;
+    font-size: 0.84rem;
+    display: none;
+  }
+  .foot {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(148, 163, 184, 0.16);
+    font-size: 0.76rem;
+    color: #94a3b8;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-row">
+      <div class="mark">S9</div>
+      <div>
+        <h1>Reforma Tributária 2027</h1>
+        <div class="sub">Aplicativo Interativo · Shop Control 9</div>
+      </div>
+    </div>
+
+    <div class="badge-sec">🔒 Conteúdo protegido com criptografia AES-256</div>
+
+    <form id="loginForm" onsubmit="unlockApp(event)">
+      <div class="field">
+        <label for="userName">Seu nome (para identificação na tela)</label>
+        <input type="text" id="userName" required minlength="3" autocomplete="name" placeholder="Ex.: João Silva" />
+      </div>
+      <div class="field">
+        <label for="accessCode">Código de acesso da equipe</label>
+        <input type="password" id="accessCode" required autocomplete="off" placeholder="Digite o código de acesso" />
+      </div>
+      <button type="submit" class="submit-btn" id="unlockBtn">Entrar no Aplicativo</button>
+      <div class="err" id="errBox"></div>
+    </form>
+
+    <div class="foot">
+      Uso interno exclusivo da equipe. Ao entrar, sua identificação é aplicada como marca d'água na tela e a cópia/impressão permanece bloqueada.
+    </div>
+  </div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+window.__DEFERRED_PWA_PROMPT = null;
+window.addEventListener("beforeinstallprompt", (e) => {
+  e.preventDefault();
+  window.__DEFERRED_PWA_PROMPT = e;
+});
+
+function b64ToBytes(b64) {
+  const bin = atob(b64);
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+async function unlockApp(ev) {
+  ev.preventDefault();
+  const name = document.getElementById("userName").value.trim();
+  const code = document.getElementById("accessCode").value.trim();
+  const btn = document.getElementById("unlockBtn");
+  const errBox = document.getElementById("errBox");
+  errBox.style.display = "none";
+
+  if (name.length < 3) {
+    errBox.textContent = "Informe seu nome completo para continuar.";
+    errBox.style.display = "block";
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = "Verificando e descriptografando...";
+
+  try {
+    const resp = await fetch("./app.enc.json", { cache: "no-store" });
+    if (!resp.ok) throw new Error("Falha ao carregar pacote protegido.");
+    const pkg = await resp.json();
+
+    const enc = new TextEncoder();
+    const baseKey = await crypto.subtle.importKey("raw", enc.encode(code), "PBKDF2", false, ["deriveKey"]);
+    const aesKey = await crypto.subtle.deriveKey(
+      { name: "PBKDF2", salt: b64ToBytes(pkg.salt), iterations: pkg.iters, hash: "SHA-256" },
+      baseKey,
+      { name: "AES-GCM", length: 256 },
+      false,
+      ["decrypt"]
+    );
+
+    const raw = b64ToBytes(pkg.data);
+    const iv = raw.slice(0, 12);
+    const cipherData = raw.slice(12);
+    const plainBuf = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, aesKey, cipherData);
+    const html = new TextDecoder().decode(plainBuf);
+
+    // Mantém a chave e o nome SOMENTE na memória da aba (nunca grava em disco)
+    window.__APP_CRYPTO_KEY = aesKey;
+    window.__APP_USER_NAME = name;
+
+    document.open();
+    document.write(html);
+    document.close();
+  } catch (e) {
+    errBox.textContent = "Código de acesso incorreto. Verifique com o responsável e tente novamente.";
+    errBox.style.display = "block";
+    btn.disabled = false;
+    btn.textContent = "Entrar no Aplicativo";
+  }
+}
+</script>
+</body>
+</html>
